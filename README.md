@@ -71,3 +71,4 @@ live-server  # npm i -g live-server
 *Karibu Zanzibar! Taste authentic culture with locals.*
 
 # innovators-of-suza
+# innovators-of-suza
